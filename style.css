@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 1);
+    position: relative;
+}
+
+header {
+    position: sticky;
+    top: 0;
+}
+
+.carousel {
+    background-color: black;
+}
+
+.header_nav {
+    width: 100%;
+    height: 70px;
+    background: rgba(39, 44, 61, 1);
+    box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.header_nav ul {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.nav_container {
+    display: flex;
+    gap: 40px;
+}
+
+.container_forum {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 241.86px;
+    height: 30px;
+    border-radius: 5px;
+    background: rgba(64, 72, 100, 1);
+    padding: 0 5px;
+    gap: 10px;
+}
+
+.form {
+    outline: none;
+    background: transparent;
+    background-color: rgba(64, 72, 100, 1);
+    border: none;
+}
+
+.header_nav ul li a {
+    font-family: Quantico;
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.header_nav ul li a:focus {
+    color: rgba(255, 156, 40, 1);
+}
+
+.inner_h1 {
+    text-align: center;
+    margin-top: 45px;
+    font-family: Quantico;
+    font-weight: 400;
+    font-size: 32px;
+    color: white;
+}
+
+.main_section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.box {
+    width: 88%;
+    height: 928px;
+    background-color: rgba(27, 30, 39, 1);
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 142px;
+}
+
+.nav_select {
+    width: 165.49px;
+    height: 30px;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    font-family: Quantico;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.box_item {
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+}
+
+.box_title h2 {
+    font-family: Quantico;
+    font-weight: 400;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 1);
+}
+
+.box_title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 30px;
+}
+
+.box_description p {
+    font-family: Quantico;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(191, 191, 191, 1);
+}
+
+.box_description {
+    width: 323px;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer_container {
+    width: 100%;
+    height: 70px;
+    background: rgba(39, 44, 61, 1);
+    box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 47px 10px 47px ;
+}
+
+.footer_container ul {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+.footer_container ul li a {
+    font-family: Quantico;
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.footer_container ul li a:focus {
+    color: rgba(255, 156, 40, 1);
+}
